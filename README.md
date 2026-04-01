@@ -467,5 +467,6 @@ Prevents lock renewal errors for long-running LLM calls.
 
 
 ## 🤝 Contributing
+<img width="528" height="540" alt="Screenshot 2026-04-01 at 1 57 07 PM" src="https://github.com/user-attachments/assets/bc5d286b-9ede-4deb-bad0-bc4a9988d9ae" />
 
 This is an educational project. Feel free to fork and experiment!
